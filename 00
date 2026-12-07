@@ -5,7 +5,7 @@
 04) JDK
 05) Difference Between JDK, JRE, and JVM
 06) How Does Java Work?
-
+07) What is the difference between JDK, JRE, and JVM?
 
 ----------------------------------------------------------------------------------------------------------
 00) What is Java
@@ -56,6 +56,22 @@
             Compiler generates .class bytecode.
             JVM loads and executes the bytecode.
             Program produces the output.
+
+07) What is the difference between JDK, JRE, and JVM?
+      JDK stands for Java Development Kit, JRE stands for Java Runtime Environment, and JVM stands for Java Virtual Machine.
+            
+            JDK is used to develop, compile, and run Java applications.
+            JRE provides the environment required to run Java applications.
+            JVM is responsible for executing Java bytecode."
+
+08) What are the 4 Pillars of OOP?      
+      The four main pillars of OOP are:
+            Encapsulation: Wrapping data and methods into a single unit and controlling access to data.
+            Inheritance: Acquiring properties and methods from another class.
+            Polymorphism: One method or interface behaving in different ways.
+            Abstraction: Hiding implementation details and showing only essential functionality."
+
+
 
 
 
