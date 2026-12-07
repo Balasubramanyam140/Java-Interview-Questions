@@ -40,7 +40,7 @@
 
 05) Difference Between JDK, JRE, and JVM
       ______________________________________________________________________________________________________
-      | JDK                                    	JRE	                              JVM                    |
+      |               JDK                      	JRE	                              JVM                    |
       ______________________________________________________________________________________________________
       |  Java Development Kit	            Java Runtime Environment	Java Virtual Machine               |
       |  Develops and runs applications	Runs applications            	Executes bytecode                  |
