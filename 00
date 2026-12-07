@@ -1,7 +1,7 @@
 00) What is Java
 01) Key features of Java
 02) What is JVM
-
+03) JRE
 
 
 ----------------------------------------------------------------------------------------------------------
@@ -20,13 +20,21 @@
       Robust: Java supports exception handling and automatic memory management.
       Multithreading: Java allows multiple threads to execute concurrently.      
 
-03) What is JVM?
+02) What is JVM?
       JVM stands for Java Virtual Machine.
       * It is responsible for executing Java bytecode.
       "JVM is a virtual machine that executes Java bytecode and converts it into machine-level instructions.
       It also manages memory and garbage collection.
+03) JRE
+      JRE stands for Java Runtime Environment.
+      * It provides the environment required to run Java applications.
+      " JRE provides the JVM and necessary libraries required to run Java applications."
 
-
+04) What is JDK?
+      JDK stands for Java Development Kit.
+      It provides tools to develop, compile, and run Java applications.
+      "JDK is a software development kit that contains tools like the Java compiler, runtime components, and libraries 
+      required to develop and execute Java applications."
 
 
 
