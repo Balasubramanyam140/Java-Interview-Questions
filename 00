@@ -4,6 +4,7 @@
 03) JRE
 04) JDK
 05) Difference Between JDK, JRE, and JVM
+06) How Does Java Work?
 
 
 ----------------------------------------------------------------------------------------------------------
@@ -48,7 +49,13 @@
       |  Used by developers	            Used to run Java programs	Executes Java programs             |
       ______________________________________________________________________________________________________
 
-
+6. How Does Java Work?
+      When we write a Java program:
+      Write Java code in a .java file.
+            Java compiler (javac) compiles it.
+            Compiler generates .class bytecode.
+            JVM loads and executes the bytecode.
+            Program produces the output.
 
 
 
