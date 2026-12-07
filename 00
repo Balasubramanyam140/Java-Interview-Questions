@@ -1,5 +1,6 @@
 00) What is Java
 01) Key features of Java
+02) What is JVM
 
 
 
@@ -18,3 +19,18 @@
       Secure: Java provides built-in security features.
       Robust: Java supports exception handling and automatic memory management.
       Multithreading: Java allows multiple threads to execute concurrently.      
+
+03) What is JVM?
+      JVM stands for Java Virtual Machine.
+      * It is responsible for executing Java bytecode.
+      "JVM is a virtual machine that executes Java bytecode and converts it into machine-level instructions.
+      It also manages memory and garbage collection.
+
+
+
+
+
+
+
+
+
