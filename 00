@@ -1,11 +1,20 @@
-00) What is JAva
+00) What is Java
+01) Key features of Java
 
 
 
 ----------------------------------------------------------------------------------------------------------
-00) What is JAva
+00) What is Java
       Java is a high-level, object-oriented, platform-independent programming language used to develop web applications, 
       mobile applications, and enterprise applications.
       * Java follows the principle of "Write Once, Run Anywhere" (WORA), meaning Java code can run on any platform 
         that has a JVM (Java Virtual Machine).
-        
+
+01) Key features of Java
+      Key Features of Java :-
+      -----------------------
+      Object-Oriented: Java supports OOP concepts like inheritance, polymorphism, encapsulation, and abstraction.
+      Platform Independent: Java programs can run on different operating systems using the JVM.
+      Secure: Java provides built-in security features.
+      Robust: Java supports exception handling and automatic memory management.
+      Multithreading: Java allows multiple threads to execute concurrently.      
