@@ -70,8 +70,13 @@
             Inheritance: Acquiring properties and methods from another class.
             Polymorphism: One method or interface behaving in different ways.
             Abstraction: Hiding implementation details and showing only essential functionality."
-
-
+      
+      1. Encapsulation
+            What is Encapsulation?
+            Encapsulation means wrapping variables and methods together in a class and restricting direct access to data.
+            We commonly achieve this using:
+                  private variables
+                  public getter and setter methods
 
 
 
