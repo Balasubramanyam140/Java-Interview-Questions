@@ -37,6 +37,15 @@
       "JDK is a software development kit that contains tools like the Java compiler, runtime components, and libraries 
       required to develop and execute Java applications."
 
+05) Difference Between JDK, JRE, and JVM
+      ______________________________________________________________________________________________________
+      | JDK                                    	JRE	                              JVM                    |
+      ______________________________________________________________________________________________________
+      |  Java Development Kit	            Java Runtime Environment	Java Virtual Machine               |
+      |  Develops and runs applications	Runs applications            	Executes bytecode                  |
+      |  Includes development tools      	Includes JVM and libraries	Part of runtime environment        |
+      |  Used by developers	            Used to run Java programs	Executes Java programs             |
+      ______________________________________________________________________________________________________
 
 
 
