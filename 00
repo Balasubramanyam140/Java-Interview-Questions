@@ -124,3 +124,28 @@
             There are two main types:
                   Compile-time polymorphism (Method Overloading)
                   Runtime polymorphism (Method Overriding)
+      4. Abstraction
+            What is Abstraction?
+                  Abstraction means hiding internal implementation details and exposing only the necessary functionality.
+                                          or
+                  "Abstraction is the process of hiding implementation details and showing only essential functionality. 
+                     In Java, abstraction can be achieved using abstract classes and interfaces."
+                 * In Java, we achieve abstraction using:
+                        Abstract classes
+                        Interfaces
+            💻 Example :-
+                  abstract class Vehicle {
+                      abstract void start();
+                  }
+                   
+                  class Car extends Vehicle {
+                      @Override
+                      void start() {
+                          System.out.println("Car started");
+                      }
+                  }
+            
+            Here:
+            
+            Vehicle defines what functionality is required.
+            Car provides the implementation.
