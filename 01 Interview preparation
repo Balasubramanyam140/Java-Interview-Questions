@@ -10,3 +10,12 @@
     "Encapsulation is the process of wrapping data and methods together into a single unit and restricting direct access to the data.
     Abstraction is the process of hiding internal implementation details and exposing only the essential functionality.
     Encapsulation mainly focuses on data protection, whereas abstraction focuses on hiding implementation complexity."
+
+
+        📘 Key Differences
+            Encapsulation	                                Abstraction
+        Protects data	                        Hides implementation details
+        Focuses on how data is accessed	        Focuses on what functionality is exposed
+        Commonly achieved using private- 	    Achieved using abstract classes and interfaces
+         - variables and public methods
+        Example: Bank account balance	        Example: ATM withdrawal
