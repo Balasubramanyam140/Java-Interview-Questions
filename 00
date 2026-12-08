@@ -6,6 +6,7 @@
 05) Difference Between JDK, JRE, and JVM
 06) How Does Java Work?
 07) What is the difference between JDK, JRE, and JVM?
+08) What are the 4 Pillars of OOP?      
 
 ----------------------------------------------------------------------------------------------------------
 00) What is Java
@@ -114,3 +115,12 @@
                   Dog is the child class.
                   Dog inherits the eat() method.
 
+      3. Polymorphism
+            What is Polymorphism?
+            Polymorphism means one name, many forms.
+                              or
+            "Polymorphism allows the same method name or interface to have different implementations. 
+               In Java, it is commonly achieved through method overloading and method overriding.
+            There are two main types:
+                  Compile-time polymorphism (Method Overloading)
+                  Runtime polymorphism (Method Overriding)
