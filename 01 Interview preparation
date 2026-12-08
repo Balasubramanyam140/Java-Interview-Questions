@@ -19,3 +19,47 @@
         Commonly achieved using private- 	    Achieved using abstract classes and interfaces
          - variables and public methods
         Example: Bank account balance	        Example: ATM withdrawal
+        
+        💻 Encapsulation Example
+                class Employee {
+                private int salary;
+                
+                public void setSalary(int salary) {
+                    this.salary = salary;
+                }
+                
+                public int getSalary() {
+                    return salary;
+                }
+                }
+        
+            Explanation:
+            
+            salary is private.
+            We cannot access it directly from another class.
+            We use getter and setter methods to access or modify it.
+            
+            This is encapsulation.
+            
+        💻 Abstraction Example
+        abstract class Vehicle {
+        abstract void start();
+        }
+        
+        class Car extends Vehicle {
+        @Override
+        void start() {
+            System.out.println("Car started");
+        }
+        }
+        
+        Explanation:
+        
+        Vehicle defines the required functionality.
+        Car provides the actual implementation.
+        Users can work with the Vehicle abstraction without needing to know how each vehicle starts.
+        ⭐ Remember
+        
+        Encapsulation = Data Hiding
+        
+        Abstraction = Implementation Hiding
