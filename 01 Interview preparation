@@ -1,0 +1,12 @@
+00) What is the difference between encapsulation and abstraction?
+01) What are the types of inheritance in Java?
+02) Does Java support multiple inheritance?
+03) What is method overloading?
+04) What is method overriding?
+05) Difference between abstract class and interface?
+06) Can we create an object of an abstract class?
+
+00)  What is the difference between Encapsulation and Abstraction?
+    "Encapsulation is the process of wrapping data and methods together into a single unit and restricting direct access to the data.
+    Abstraction is the process of hiding internal implementation details and exposing only the essential functionality.
+    Encapsulation mainly focuses on data protection, whereas abstraction focuses on hiding implementation complexity."
