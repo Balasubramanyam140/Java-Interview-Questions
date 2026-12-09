@@ -9,9 +9,12 @@
 08) What are the 4 Pillars of OOP?      
 09) What is a Class?
 10) What is an Object?
+----------------------------------------------------------------------------------------
 11) What is a Constructor in Java?
+12) Types of Constructors in Java
 
 ----------------------------------------------------------------------------------------------------------
+___________________________________________________________________________________________________________________
 00) What is Java
       Java is a high-level, object-oriented, platform-independent programming language used to develop web applications, 
       mobile applications, and enterprise applications.
@@ -159,9 +162,58 @@
 10) What is an Object?
       "An object is an instance of a class. It has state and behavior, and we can use it to access the variables and methods
          defined in the class."
+_____________________________________________________________________________________________________________________
 
 11) What is a Constructor in Java?
       A constructor in Java is a special member of a class that is automatically called when an object is created. 
        It is mainly used to initialize instance variables.
+      * A constructor has the same name as the class and does not have a return type."
+      Important Points
+            Constructor name must match the class name.
+            It does not have a return type, not even void.
+            It is called automatically when an object is created using new.
+            It is used to initialize objects.
+            Constructors can be overloaded.
+            Constructors cannot be overridden.
+            Ex: -
+                  class Employee {
+                  
+                      Employee() {
+                          System.out.println("Constructor called");
+                      }
+                  
+                      public static void main(String[] args) {
+                  
+                          Employee emp = new Employee();
+                  
+                      }
+                  }
+12) Types of Constructors in Java
+
+      There are two commonly used types of constructors:
+      A. Default Constructor
+      B. No-argument constructor
+      C. Parameterized constructor
       
-      A constructor has the same name as the class and does not have a return type."
+      Java also provides a default constructor when no constructor is explicitly declared.
+      
+      🔹 A. Default Constructor
+      
+      A default constructor is automatically provided by the Java compiler when we don't define any constructor.
+      
+      Example :-
+            class Student {
+                      int id;
+                      String name;
+                  
+                      public static void main(String[] args) {
+                  
+                          Student s = new Student();
+                  
+                          System.out.println(s.id);
+                          System.out.println(s.name);
+                      }
+                  }
+            Output :-
+                  0
+                  null
