@@ -12,6 +12,7 @@
 ----------------------------------------------------------------------------------------
 11) What is a Constructor in Java?
 12) Types of Constructors in Java
+13) What is Constructor Overloading?
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -266,8 +267,25 @@ ________________________________________________________________________________
             Output :-
                   101 Bonu
 
+13) What is Constructor Overloading?
 
-
+      Constructor overloading means defining multiple constructors in the same class with different parameter lists.
+      class Employee {
+                Employee() {
+                    System.out.println("Default values");
+                }
+                Employee(int id) {
+                    System.out.println("Employee ID: " + id);
+                }
+                Employee(int id, String name) {
+                    System.out.println(id + " " + name);
+                }
+                public static void main(String[] args) {
+                    Employee e1 = new Employee();
+                    Employee e2 = new Employee(101);
+                    Employee e3 = new Employee(102, "Bonu");
+                }
+            }
 
 
 
