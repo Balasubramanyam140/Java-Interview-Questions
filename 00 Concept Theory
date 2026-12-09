@@ -7,6 +7,9 @@
 06) How Does Java Work?
 07) What is the difference between JDK, JRE, and JVM?
 08) What are the 4 Pillars of OOP?      
+09) What is a Class?
+10) What is an Object?
+
 
 ----------------------------------------------------------------------------------------------------------
 00) What is Java
@@ -149,3 +152,10 @@
             
             Vehicle defines what functionality is required.
             Car provides the implementation.
+ 
+09) What is a Class?
+      "A class is a blueprint or template for creating objects. It defines the properties and behaviors that objects can have."
+
+10) What is an Object?
+      "An object is an instance of a class. It has state and behavior, and we can use it to access the variables and methods
+         defined in the class."
