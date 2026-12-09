@@ -217,3 +217,58 @@ ________________________________________________________________________________
             Output :-
                   0
                   null
+      B. No-Argument Constructor
+            A no-argument constructor is a constructor that doesn't accept any parameters.
+            
+            Example : -
+                  class Student {
+                   
+                      Student() {
+                          System.out.println("Student object created");
+                      }
+                   
+                      public static void main(String[] args) {
+                   
+                          Student s = new Student();
+                   
+                      }
+                  }
+            Output :-
+                  Student object created
+                  
+                  Remember: A default constructor is compiler-generated, whereas an explicitly written 
+                        no-argument constructor is programmer-defined.
+
+      C. Parameterized Constructor
+                  A parameterized constructor accepts parameters to initialize an object with specific values.
+            Example :-
+                  class Employee {
+                   
+                      int id;
+                      String name;
+                   
+                      Employee(int id, String name) {
+                          this.id = id;
+                          this.name = name;
+                      }
+                   
+                      void display() {
+                          System.out.println(id + " " + name);
+                      }
+                   
+                      public static void main(String[] args) {
+                   
+                          Employee e1 = new Employee(101, "Bonu");
+                   
+                          e1.display();
+                      }
+                  }
+            Output :-
+                  101 Bonu
+
+
+
+
+
+
+
