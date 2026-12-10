@@ -16,6 +16,8 @@
 ----------------------------------------------------------------------------------------------------------
 14) What is String?
 15) How Many Ways Can We Create a String?
+16) What is String Constant Pool?
+
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
 00) What is Java
@@ -304,3 +306,14 @@ ________________________________________________________________________________
             2. Using the new Keyword
                   String s2 = new String("Java");
             This explicitly creates a new String object.
+
+16) What is String Constant Pool?
+     The String Constant Pool is a special area in heap memory where Java stores and reuses String objects. 
+      It improves memory efficiency by avoiding unnecessary duplicate objects
+      Ex:-
+            String s1 = "Java";
+            String s2 = "Java";
+            
+            System.out.println(s1 == s2);
+         output :
+                  true
