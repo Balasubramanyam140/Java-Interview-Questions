@@ -23,6 +23,7 @@
 19) What is Exception Handling?
 20) What are the Types of Exceptions in Java?
 21) Difference Between throw and throws
+22) Difference Between final, finally, and finalize()
 
 
 ----------------------------------------------------------------------------------------------------------
@@ -391,3 +392,23 @@ ________________________________________________________________________________
 21) Difference Between throw and throws
       "The throw keyword is used to explicitly throw an exception, whereas throws is used in a method declaration to specify exceptions
        that the method may propagate to its caller."
+
+
+22) Difference Between final, finally, and finalize()
+      "final is a keyword used to restrict reassignment, overriding, or inheritance.
+      finally is a block used for cleanup during exception handling.
+      finalize() is a deprecated legacy method associated with garbage collection."
+      🔹 final
+            final is a keyword.
+            
+            It can be used with:
+            
+            Variables
+            Methods
+            Classes
+       🔹 finally
+            finally is a block associated with exception handling.      
+      🔹 finalize()
+            finalize() is a legacy method associated with object finalization.
+            It was historically used for cleanup before garbage collection.
+            Important: finalize() is deprecated for removal and should not be used in modern Java applications.
