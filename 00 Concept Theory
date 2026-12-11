@@ -21,6 +21,8 @@
 ----------------------------------------------------------------------------------------------------------
 18) What is an Exception in Java?
 19) What is Exception Handling?
+20) What are the Types of Exceptions in Java?
+21) Difference Between throw and throws
 
 
 ----------------------------------------------------------------------------------------------------------
@@ -385,3 +387,7 @@ ________________________________________________________________________________
                   ArrayIndexOutOfBoundsException
                   NumberFormatException
                   ClassCastException
+
+21) Difference Between throw and throws
+      "The throw keyword is used to explicitly throw an exception, whereas throws is used in a method declaration to specify exceptions
+       that the method may propagate to its caller."
