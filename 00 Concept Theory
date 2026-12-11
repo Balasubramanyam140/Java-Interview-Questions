@@ -24,7 +24,7 @@
 20) What are the Types of Exceptions in Java?
 21) Difference Between throw and throws
 22) Difference Between final, finally, and finalize()
-
+23) What is Custom Exception?
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -412,3 +412,7 @@ ________________________________________________________________________________
             finalize() is a legacy method associated with object finalization.
             It was historically used for cleanup before garbage collection.
             Important: finalize() is deprecated for removal and should not be used in modern Java applications.
+
+23)What is a Custom Exception?
+      A custom exception is a user-defined exception class.
+      We create custom exceptions when standard Java exceptions do not clearly represent a specific application problem.
