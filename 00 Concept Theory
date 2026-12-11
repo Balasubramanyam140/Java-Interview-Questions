@@ -20,6 +20,8 @@
 17) String vs StringBuilder vs StringBuffer
 ----------------------------------------------------------------------------------------------------------
 18) What is an Exception in Java?
+19) What is Exception Handling?
+
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -340,3 +342,46 @@ ________________________________________________________________________________
       An exception is an event that occurs during program execution and disrupts the normal flow of the program.
       * Exception handling is a mechanism used to handle runtime problems gracefully so that the application 
          can respond appropriately instead of terminating unexpectedly."
+
+19) What is Exception Handling?
+      "Exception handling in Java is a mechanism used to handle runtime errors and maintain the normal flow of an application wherever possible.
+                                          or
+      Exception handling allows us to manage exceptions and prevent unexpected termination when recovery is possible.\
+      Java provides five important keywords:
+            try
+            catch
+            finally
+            throw
+            throws
+
+20) What are the Types of Exceptions in Java?
+      There are two main categories of exceptions:
+            Checked Exceptions
+            Unchecked Exceptions
+      🔹 A. Checked Exceptions      
+            -------------------
+            "Checked exceptions are exceptions that the compiler requires us to handle or declare. 
+              Examples include IOException and SQLException."
+                           or
+            Checked exceptions are checked by the compiler.
+            The compiler requires us to either handle them or declare them using throws.
+                Examples:-
+                  IOException
+                  SQLException
+                  FileNotFoundException
+                  ClassNotFoundException
+                  InterruptedException
+
+            B. Unchecked Exceptions
+            -------------------------
+            "Unchecked exceptions are exceptions that are not checked by the compiler. They usually occur because of programming errors, 
+               such as dividing by zero or accessing an invalid array index."
+                                           or
+            Unchecked exceptions occur during execution, and the compiler does not require us to handle or declare them.
+            They are subclasses of RuntimeException.
+               Examples
+                  ArithmeticException
+                  NullPointerException
+                  ArrayIndexOutOfBoundsException
+                  NumberFormatException
+                  ClassCastException
