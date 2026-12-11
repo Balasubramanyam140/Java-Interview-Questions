@@ -18,6 +18,8 @@
 15) How Many Ways Can We Create a String?
 16) What is String Constant Pool?
 17) String vs StringBuilder vs StringBuffer
+----------------------------------------------------------------------------------------------------------
+18) What is an Exception in Java?
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -332,3 +334,9 @@ ________________________________________________________________________________
             Mutable
             Methods are synchronized
             Suitable when synchronized operations are required
+
+--------------------------------------------------------------------------------------------------------------------
+18) What is an Exception in Java?
+      An exception is an event that occurs during program execution and disrupts the normal flow of the program.
+      * Exception handling is a mechanism used to handle runtime problems gracefully so that the application 
+         can respond appropriately instead of terminating unexpectedly."
