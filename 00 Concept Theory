@@ -17,6 +17,7 @@
 14) What is String?
 15) How Many Ways Can We Create a String?
 16) What is String Constant Pool?
+17) String vs StringBuilder vs StringBuffer
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -317,3 +318,17 @@ ________________________________________________________________________________
             System.out.println(s1 == s2);
          output :
                   true
+
+17) String vs StringBuilder vs StringBuffer
+      String
+            Immutable
+            Changes create new String objects      
+            Suitable for text that doesn't change frequently
+      StringBuilder
+            Mutable
+            Not synchronized
+            Suitable for frequent String modifications in single-threaded code
+      StringBuffer
+            Mutable
+            Methods are synchronized
+            Suitable when synchronized operations are required
