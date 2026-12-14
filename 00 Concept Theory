@@ -31,6 +31,9 @@
 26) Main Interfaces in Collections Framework?
 27) What is List in Java?
 28) What is Set in Java?
+29) What is Map in Java?
+----------------------------------------------------------------------------------------------------------
+30) What Are Java 8 Features?
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -492,3 +495,21 @@ ________________________________________________________________________________
             Values can be duplicated.
             HashMap allows one null key and multiple null values.
             HashMap does not guarantee iteration order.
+-------------------------------------------------------------------------------------------------------------
+30) What Are Java 8 Features?
+      "Java 8 introduced several important features, such as Lambda Expressions, Functional Interfaces, 
+        Stream API, Optional, Method References, and default and static methods in interfaces.
+      * These features help developers write cleaner, more concise, and maintainable code."
+                              Important Java 8 Features
+            ____________________________________________________________________________
+                        Feature	                        Purpose
+            ______________________________________________________________________________
+            Lambda Expression	                  Write concise functional code
+            Functional Interface	            Interface with one abstract method
+            Stream API                        	Process collections declaratively
+            Optional	                        Represent a value that may be absent
+            Method Reference	                  Refer to existing methods
+            Default Methods	                  Provide implementations in interfaces
+            Static Methods                  	Define utility methods in interfaces
+            Date and Time API	                  Work with dates and times
+            ______________________________________________________________________________
