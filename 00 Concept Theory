@@ -25,6 +25,9 @@
 21) Difference Between throw and throws
 22) Difference Between final, finally, and finalize()
 23) What is Custom Exception?
+----------------------------------------------------------------------------------------------------------
+24) What is the Collections Framework in Java?
+
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -416,3 +419,25 @@ ________________________________________________________________________________
 23)What is a Custom Exception?
       A custom exception is a user-defined exception class.
       We create custom exceptions when standard Java exceptions do not clearly represent a specific application problem.
+
+-------------------------------------------------------------------------------------------------------------------------
+24) What is the Collections Framework in Java?
+      "The Java Collections Framework provides a set of interfaces and classes to store and manipulate groups of objects dynamically.
+      
+      It includes interfaces such as List, Set, Queue, and Map, along with implementations like ArrayList, LinkedList, HashSet, and HashMap."
+            Advantages of Collections
+                  * Dynamic storage
+                  * Easy insertion and deletion
+                  * Searching and sorting
+                  * Reusable data structures
+                  * Built-in methods
+                  * Improved code maintainability
+
+25) Collection vs Collections
+            
+                  Collection	                        Collections
+            Interface	                         Utility class
+            Represents a group of objects	       Provides utility methods
+            Parent interface of List, Set, 	Contains methods such as sort() and reverse()
+               and Queue 
+            java.util.Collection	            java.util.Collections
