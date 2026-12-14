@@ -29,7 +29,7 @@
 24) What is the Collections Framework in Java?
 25) Collection vs Collections?
 26) Main Interfaces in Collections Framework?
-
+27) What is List in Java?
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -450,3 +450,20 @@ ________________________________________________________________________________
             Set
             Queue
             Map
+27) What is List in Java?
+      "List is an interface in Java that represents an ordered collection of elements. 
+       It allows duplicates and supports index-based access. Common implementations include ArrayList and LinkedList."
+                                          or
+      A List is an ordered collection that allows duplicate elements.
+            
+      Important Features
+            Maintains insertion order.
+            Allows duplicate elements.
+            Supports index-based access.
+            Can store multiple null values in common implementations such as ArrayList.
+
+      Common Implementations
+            ArrayList
+            LinkedList
+            Vector
+            Stack
