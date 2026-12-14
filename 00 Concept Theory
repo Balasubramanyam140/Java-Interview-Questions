@@ -27,6 +27,8 @@
 23) What is Custom Exception?
 ----------------------------------------------------------------------------------------------------------
 24) What is the Collections Framework in Java?
+25) Collection vs Collections?
+26) Main Interfaces in Collections Framework?
 
 
 ----------------------------------------------------------------------------------------------------------
@@ -441,3 +443,10 @@ ________________________________________________________________________________
             Parent interface of List, Set, 	Contains methods such as sort() and reverse()
                and Queue 
             java.util.Collection	            java.util.Collections
+
+26) Main Interfaces in Collections Framework?
+      The main interfaces are:
+            List
+            Set
+            Queue
+            Map
