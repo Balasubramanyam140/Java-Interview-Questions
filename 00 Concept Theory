@@ -30,6 +30,7 @@
 25) Collection vs Collections?
 26) Main Interfaces in Collections Framework?
 27) What is List in Java?
+28) What is Set in Java?
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -467,3 +468,11 @@ ________________________________________________________________________________
             LinkedList
             Vector
             Stack
+28) What is Set in Java?
+      A Set is a collection that does not allow duplicate elements.
+      Important Features
+            Does not allow duplicates.
+            Ordering depends on implementation.
+            HashSet does not guarantee iteration order.
+            LinkedHashSet maintains insertion order.
+            TreeSet maintains sorted order.
