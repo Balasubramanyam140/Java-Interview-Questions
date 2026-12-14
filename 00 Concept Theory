@@ -34,6 +34,12 @@
 29) What is Map in Java?
 ----------------------------------------------------------------------------------------------------------
 30) What Are Java 8 Features?
+31) What Is a Lambda Expression?
+32) What Is a Functional Interface?
+33) What Is Stream API?
+34) Difference Between map() and filter()
+35) What Is forEach()?
+36) What Is Optional in Java?
 
 ----------------------------------------------------------------------------------------------------------
 ___________________________________________________________________________________________________________________
@@ -513,3 +519,100 @@ ________________________________________________________________________________
             Static Methods                  	Define utility methods in interfaces
             Date and Time API	                  Work with dates and times
             ______________________________________________________________________________
+
+31) What Is a Lambda Expression?
+      "A Lambda Expression is a feature introduced in Java 8 that allows us to implement functional interfaces using concise syntax.
+      It reduces boilerplate code and supports functional programming."
+            Syntax
+            (parameters) -> expression
+
+32) What Is a Functional Interface?
+      "A functional interface is an interface that contains exactly one abstract method.
+      It is mainly used with Lambda Expressions and Method References.
+      We can use the @FunctionalInterface annotation to ensure the interface follows this rule."
+
+           `             Important Built-in Functional Interfaces
+            ______________________________________________________________________________
+                  Interface	           Main Method            	Purpose
+            ______________________________________________________________________________
+                  Predicate	            test()	      Checks a condition
+                  Function<T,R>	      apply()	      Transforms a value
+                  Consumer	            accept()	      Consumes a value
+                  Supplier	            get()	            Supplies a value
+            ______________________________________________________________________________
+
+33) What Is Stream API?
+      The Stream API was introduced in Java 8 to process sequences of elements using operations such as filtering, mapping, and sorting.
+      Streams do not store data themselves and generally do not modify the original collection."
+      It is commonly used with collections.
+
+34) Difference Between map() and filter()
+       "The filter method is used to select elements based on a condition, whereas the map method is used to transform each element into another value."
+                 
+      filter()      
+            Used to select elements based on a condition.
+      Example
+            List<Integer> numbers =
+                    Arrays.asList(10, 15, 20, 25);
+             
+            numbers.stream()
+                   .filter(n -> n > 15)
+                   .forEach(System.out::println);
+      Output
+            20
+            25
+      
+      map()      
+      Used to transform each element.       
+            💻 Example
+                  List<Integer> numbers =
+                          Arrays.asList(10, 15, 20, 25);
+                   
+                  numbers.stream()
+                         .map(n -> n * 2)
+                         .forEach(System.out::println);
+            Output
+                  20
+                  30
+                  40
+                  50
+            
+                        Difference
+                  _______________________________________________________________________________
+                        map()	                  filter()
+                  _______________________________________________________________________________
+                  Transforms elements	                  Selects elements
+                  Uses Function	                        Uses Predicate
+                  Produces one result per input element	May remove elements
+                  Example: Multiply by 2                  	Example: Select even numbers
+                  _______________________________________________________________________________
+
+35) What Is forEach()?
+      forEach() is used to perform an action on each element.
+      "forEach is used to perform an action on each element of a collection or stream. 
+         It is commonly used with Lambda Expressions and Method References."
+
+36) What Is Optional in Java?
+      Optional is a class introduced in Java 8 that represents a value that may or may not be present.
+      It helps developers handle absent values explicitly and reduce the risk of NullPointerException when used correctly."
+                        or
+      Optional is a container object that may or may not contain a non-null value.
+      It helps us handle missing values explicitly.
+
+37) What Is a Method Reference?
+      A Method Reference is a shorter way to refer to an existing method.
+      It uses the :: operator.
+                        or
+      "A Method Reference is a Java 8 feature that allows us to refer to an existing method using the double-colon operator.
+      It provides a concise alternative to certain Lambda Expressions."
+            Example Using Lambda
+                  List<String> names =
+                          Arrays.asList("Java", "Python", "SQL");
+                   
+                  names.forEach(name -> System.out.println(name));
+            Using Method Reference
+                  names.forEach(System.out::println);
+            Output
+                  Java
+                  Python
+                  SQL
