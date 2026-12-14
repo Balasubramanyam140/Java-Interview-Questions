@@ -469,6 +469,9 @@ ________________________________________________________________________________
             Vector
             Stack
 28) What is Set in Java?
+      "Set is an interface in Java that stores unique elements and does not allow duplicates. 
+         Common implementations include HashSet, LinkedHashSet, and TreeSet."
+                                    or
       A Set is a collection that does not allow duplicate elements.
       Important Features
             Does not allow duplicates.
@@ -476,3 +479,16 @@ ________________________________________________________________________________
             HashSet does not guarantee iteration order.
             LinkedHashSet maintains insertion order.
             TreeSet maintains sorted order.
+
+29) What is Map in Java?
+      "Map is an interface that stores elements as key-value pairs. Each key must be unique,
+         but multiple keys can have the same value. Common implementations include HashMap, LinkedHashMap, and TreeMap."
+                        or
+      A Map stores data in key-value pairs.
+      Each key must be unique, but values can be duplicated.
+      Important Features
+            Stores key-value pairs.
+            Keys are unique.
+            Values can be duplicated.
+            HashMap allows one null key and multiple null values.
+            HashMap does not guarantee iteration order.
